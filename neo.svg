@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240" width="620" height="660" role="img" aria-label="Neo, a friendly blue owl waving">
+<style>
+.bob{animation:bob 3s ease-in-out infinite}
+.wave{transform-box:fill-box;transform-origin:0% 0%;animation:wave 2s ease-in-out infinite}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+.zz{animation:zz 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}15%,45%{transform:rotate(-35deg)}30%{transform:rotate(-10deg)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes zz{50%{transform:translateY(-12px);opacity:.3}}
+@media (prefers-reduced-motion: reduce){.bob,.wave,.blink,.zz{animation:none}}
+</style>
+<g transform="translate(10 12)">
+<g class="bob">
+<path d="M35 125 Q-5 110 2 65 Q35 75 50 105 Z" fill="#3544a8"/>
+<path d="M75 190 v18 M65 210 h20 M125 190 v18 M115 210 h20" stroke="#ffb43a" stroke-width="9" stroke-linecap="round"/>
+<path d="M45 75 L50 15 L95 50 Q100 49 105 50 L150 15 L155 75 Q180 110 175 140 Q165 195 100 195 Q35 195 25 140 Q20 110 45 75 Z" fill="#4c5fd5"/>
+<g class="blink"><circle cx="72" cy="100" r="36" fill="#fff6e5"/><circle cx="128" cy="100" r="36" fill="#fff6e5"/></g>
+<ellipse cx="100" cy="166" rx="44" ry="28" fill="#fff6e5"/>
+<path d="M84 158 l7 7 l7 -7 M102 158 l7 7 l7 -7 M93 176 l7 7 l7 -7" fill="none" stroke="#ffb43a" stroke-width="4" stroke-linecap="round"/>
+<path class="wave" d="M172 115 Q200 150 160 175 Q150 145 172 115 Z" fill="#3544a8"/>
+<g class="blink"><circle cx="72" cy="100" r="19" fill="#1c2147"/><circle cx="78" cy="93" r="6" fill="#ffffff"/><circle cx="128" cy="100" r="19" fill="#1c2147"/><circle cx="134" cy="93" r="6" fill="#ffffff"/></g>
+<path d="M88 122 L112 122 L100 142 Z" fill="#ffb43a" stroke="#ffb43a" stroke-width="6" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

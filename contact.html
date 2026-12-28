@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Neowise Studios</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<nav><a class="logo" href="index.html"><img src="logo.svg" width="376" height="312" alt="Neowise Studios"></a><div><a href="name.html">Our name</a><a href="services.html">Services</a><a href="blink.html">Blink Chat</a><a href="team.html">Team</a><a href="jobs.html">Jobs</a><a class="on" href="contact.html">Contact</a></div></nav>
+
+<section id="contact"><div class="card">
+<h2>Got something new in mind?</h2>
+<p class="sub">Tell us what you want to build and who it is for.</p>
+<form id="brief"><input id="bn" placeholder="Your name" aria-label="Your name" required><select id="bt" aria-label="Project type"><option>Website</option><option>Web app</option><option>Interface design</option><option>Blink Chat enquiry</option></select><textarea id="bd" rows="4" placeholder="What do you have in mind?" aria-label="Project details" required></textarea><button class="btn">Copy my brief</button></form>
+<div id="mail">hello@neowise.example</div>
+<button class="btn main" id="copy">Copy email</button>
+</div></section>
+
+<section id="faq">
+<h2>Questions</h2>
+<details><summary>What does Neowise Studios build?</summary><p>Websites, web apps and interface design, along with our own product, Blink Chat.</p></details>
+<details><summary>How do I start a project?</summary><p>Fill in the short brief above, copy it and email it to us.</p></details>
+<details><summary>I only have a rough idea. Is that enough?</summary><p>Yes. Discovery is where a rough idea becomes a plan.</p></details>
+</section>
+
+<footer><img class="mascot" src="neo.svg" width="620" height="660" alt="Neo, the Neowise Studios owl mascot, waving"><p>© <span id="yr">2026</span> Neowise Studios. Not affiliated with NASA or the NEOWISE mission.</p></footer>
+<script src="js/main.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/live.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>
